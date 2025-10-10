@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { MapPin, Phone, Clock, Star } from "lucide-react";
-import type { ContactInfo } from "@/types/home-type";
 import { envs } from "@/core/config/envs";
 
 const CONTACT_INFO = {
