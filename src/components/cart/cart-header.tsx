@@ -23,7 +23,7 @@ export default function CartHeader() {
 
             <Link href="/" className="flex-shrink-0">
               <h1 className="text-xl md:text-2xl font-bold text-primary">
-                Mundial Revenda
+                Caixa Fechada
               </h1>
             </Link>
           </div>

@@ -12,6 +12,7 @@ import { Menu, Package, Heart, User, ShoppingCart } from "lucide-react";
 import { navigationItems } from "@/lib/mock-data";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import CartSidebar from "@/components/cart/cart-sidebar";
 import {
   Sheet,
   SheetContent,
@@ -88,22 +89,24 @@ export default function MobileBottomNav() {
             <span className="text-xs font-medium">Conta</span>
           </Link>
 
-          {/* Carrinho */}
-          <Link
-            href="/carrinho"
-            className="flex flex-col items-center gap-1 px-3 py-2 text-muted-foreground hover:text-foreground transition-colors relative"
-          >
-            <div className="relative">
-              <ShoppingCart className="h-5 w-5" />
-              <Badge
-                variant="destructive"
-                className="absolute -top-2 -right-2 h-4 w-4 flex items-center justify-center p-0 text-xs"
-              >
-                3
-              </Badge>
-            </div>
-            <span className="text-xs font-medium">Carrinho</span>
-          </Link>
+          {/* Carrinho - Cart Sidebar */}
+          <CartSidebar
+            itemCount={2}
+            trigger={
+              <button className="flex flex-col items-center gap-1 px-3 py-2 text-muted-foreground hover:text-foreground transition-colors relative">
+                <div className="relative">
+                  <ShoppingCart className="h-5 w-5" />
+                  <Badge
+                    variant="destructive"
+                    className="absolute -top-2 -right-2 h-4 w-4 flex items-center justify-center p-0 text-xs"
+                  >
+                    2
+                  </Badge>
+                </div>
+                <span className="text-xs font-medium">Carrinho</span>
+              </button>
+            }
+          />
         </div>
       </nav>
     </div>

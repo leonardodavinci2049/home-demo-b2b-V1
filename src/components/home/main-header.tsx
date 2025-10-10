@@ -6,11 +6,11 @@
 "use client";
 
 import Link from "next/link";
-import { Search, MessageCircle, User, ShoppingCart } from "lucide-react";
+import { Search, MessageCircle, User } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import ModeToggle from "@/components/theme/mode-toggle";
+import CartSidebar from "@/components/cart/cart-sidebar";
 
 export default function MainHeader() {
   return (
@@ -49,15 +49,8 @@ export default function MainHeader() {
             </span>
           </Button>
 
-          <Button variant="ghost" size="sm" className="relative">
-            <ShoppingCart className="h-5 w-5" />
-            <Badge
-              variant="destructive"
-              className="absolute -top-1 -right-1 h-5 w-5 flex items-center justify-center p-0 text-xs"
-            >
-              3
-            </Badge>
-          </Button>
+          {/* Cart Sidebar */}
+          <CartSidebar itemCount={2} />
 
           {/* Theme Toggle */}
           <ModeToggle />
