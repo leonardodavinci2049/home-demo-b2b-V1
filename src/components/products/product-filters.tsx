@@ -84,112 +84,125 @@ export default function ProductFilters({ categories, onFilterChange }: ProductFi
 
   return (
     <div className="mb-8">
-      {/* Filters Bar */}
-      <div className="bg-card border border-border rounded-lg shadow-md p-4">
-        <div className="flex flex-wrap items-center gap-4">
-          {/* Filter Icon and Label */}
-          <div className="flex items-center gap-2 text-destructive font-medium">
-            <FilterIcon className="h-4 w-4" />
-            <span>Filtros</span>
-          </div>
+      {/* Filters Panel */}
+      <div className="bg-card border border-border rounded-lg shadow-lg p-6">
+        {/* Filter Icon and Label - Top Left */}
+        <div className="flex items-center gap-2 text-destructive font-medium mb-4">
+          <FilterIcon className="h-4 w-4" />
+          <span>Filtros</span>
+        </div>
 
+        {/* Filter Controls - Grid Layout */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 items-end">
           {/* Category Filter */}
-          <div className="relative">
-            <Button
-              variant="outline"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShowCategoryDropdown(!showCategoryDropdown);
-              }}
-              className="min-w-[180px] justify-between bg-background hover:bg-muted border-muted-foreground/20 shadow-sm"
-            >
-              {filters.category 
-                ? categories.find(c => c.id === filters.category)?.name || "Todas as Categorias"
-                : "Todas as Categorias"
-              }
-              <ChevronDownIcon className="h-4 w-4" />
-            </Button>
-          
-            {showCategoryDropdown && (
-              <div 
-                className="absolute top-full left-0 mt-2 w-64 bg-card border border-border rounded-lg shadow-lg z-20 overflow-hidden"
-                onClick={(e) => e.stopPropagation()}
+          <div className="space-y-2">
+            <label className="text-sm font-medium text-muted-foreground">
+              Categoria
+            </label>
+            <div className="relative">
+              <Button
+                variant="outline"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowCategoryDropdown(!showCategoryDropdown);
+                }}
+                className="w-full justify-between bg-background hover:bg-muted border-muted-foreground/20 shadow-sm"
               >
-                <div className="p-2 max-h-64 overflow-y-auto">
-                  {categories.map((category) => (
-                    <button
-                      key={category.id}
-                      onClick={() => {
-                        handleFilterChange({ category: category.id });
-                        setShowCategoryDropdown(false);
-                      }}
-                      className="w-full text-left p-2 hover:bg-muted rounded transition-colors"
-                    >
-                      <div className="font-medium">{category.name}</div>
-                      {category.description && (
-                        <div className="text-sm text-muted-foreground">{category.description}</div>
-                      )}
-                    </button>
-                  ))}
+                {filters.category 
+                  ? categories.find(c => c.id === filters.category)?.name || "Todas as Categorias"
+                  : "Todas as Categorias"
+                }
+                <ChevronDownIcon className="h-4 w-4" />
+              </Button>
+            
+              {showCategoryDropdown && (
+                <div 
+                  className="absolute top-full left-0 mt-2 w-full bg-card border border-border rounded-lg shadow-lg z-20 overflow-hidden"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="p-2 max-h-64 overflow-y-auto">
+                    {categories.map((category) => (
+                      <button
+                        key={category.id}
+                        onClick={() => {
+                          handleFilterChange({ category: category.id });
+                          setShowCategoryDropdown(false);
+                        }}
+                        className="w-full text-left p-2 hover:bg-muted rounded transition-colors"
+                      >
+                        <div className="font-medium">{category.name}</div>
+                        {category.description && (
+                          <div className="text-sm text-muted-foreground">{category.description}</div>
+                        )}
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            )}
+              )}
+            </div>
           </div>
 
           {/* Subcategory Filter */}
-          <div className="relative">
-            <Button
-              variant="outline"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShowSubcategoryDropdown(!showSubcategoryDropdown);
-              }}
-              disabled={!filters.category}
-              className="min-w-[180px] justify-between bg-background hover:bg-muted border-muted-foreground/20 shadow-sm disabled:opacity-50"
-            >
-              {filters.subcategory || "Todas as Subcategorias"}
-              <ChevronDownIcon className="h-4 w-4" />
-            </Button>
-          
-            {showSubcategoryDropdown && availableSubcategories.length > 0 && (
-              <div 
-                className="absolute top-full left-0 mt-2 w-48 bg-card border border-border rounded-lg shadow-lg z-20 overflow-hidden"
-                onClick={(e) => e.stopPropagation()}
+          <div className="space-y-2">
+            <label className="text-sm font-medium text-muted-foreground">
+              Subcategoria
+            </label>
+            <div className="relative">
+              <Button
+                variant="outline"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowSubcategoryDropdown(!showSubcategoryDropdown);
+                }}
+                disabled={!filters.category}
+                className="w-full justify-between bg-background hover:bg-muted border-muted-foreground/20 shadow-sm disabled:opacity-50"
               >
-                <div className="p-2 max-h-64 overflow-y-auto">
-                  {availableSubcategories.map((subcategory) => (
-                    <button
-                      key={subcategory}
-                      onClick={() => {
-                        handleFilterChange({ subcategory });
-                        setShowSubcategoryDropdown(false);
-                      }}
-                      className="w-full text-left p-2 hover:bg-muted rounded transition-colors"
-                    >
-                      {subcategory}
-                    </button>
-                  ))}
+                {filters.subcategory || "Todas as Subcategorias"}
+                <ChevronDownIcon className="h-4 w-4" />
+              </Button>
+            
+              {showSubcategoryDropdown && availableSubcategories.length > 0 && (
+                <div 
+                  className="absolute top-full left-0 mt-2 w-full bg-card border border-border rounded-lg shadow-lg z-20 overflow-hidden"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="p-2 max-h-64 overflow-y-auto">
+                    {availableSubcategories.map((subcategory) => (
+                      <button
+                        key={subcategory}
+                        onClick={() => {
+                          handleFilterChange({ subcategory });
+                          setShowSubcategoryDropdown(false);
+                        }}
+                        className="w-full text-left p-2 hover:bg-muted rounded transition-colors"
+                      >
+                        {subcategory}
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            )}
+              )}
+            </div>
           </div>
 
           {/* Clear Filters Button */}
-          {hasActiveFilters && (
-            <Button
-              variant="outline"
-              onClick={clearFilters}
-              className="bg-muted hover:bg-muted/80 border-muted-foreground/20 shadow-sm flex items-center gap-2"
-            >
-              <XIcon className="h-4 w-4" />
-              Limpar Filtros
-            </Button>
-          )}
+          <div className="flex justify-start">
+            {hasActiveFilters && (
+              <Button
+                variant="outline"
+                onClick={clearFilters}
+                className="bg-muted hover:bg-muted/80 border-muted-foreground/20 shadow-sm flex items-center gap-2"
+              >
+                <XIcon className="h-4 w-4" />
+                Limpar Filtros
+              </Button>
+            )}
+          </div>
         </div>
 
         {/* Active Filters Badges */}
         {hasActiveFilters && (
-          <div className="mt-4 p-3 bg-muted/30 rounded-lg border border-muted-foreground/10">
+          <div className="mt-6 p-3 bg-muted/30 rounded-lg border border-muted-foreground/10">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm text-muted-foreground font-medium">Filtros ativos:</span>
           
