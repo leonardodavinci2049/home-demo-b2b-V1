@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { envs } from "@/core/config/envs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -15,18 +16,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: `Política de Privacidade - ${process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}`,
+  title: `Política de Privacidade - ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
   description:
-    "Política de privacidade e proteção de dados para e-commerce atacadista B2B. Saiba como coletamos, utilizamos e protegemos suas informações pessoais e empresariais.",
+    `Política de privacidade e proteção de dados da ${envs.NEXT_PUBLIC_COMPANY_NAME}. Saiba como coletamos, utilizamos e protegemos suas informações pessoais e empresariais.`,
 };
 
 export default function PrivacyPage() {
   const currentDate = new Date().toLocaleDateString("pt-BR");
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda";
-  const companyEmail =
-    process.env.NEXT_PUBLIC_COMPANY_EMAIL || "contato@mundialrevenda.com.br";
-  const companyPhone =
-    process.env.NEXT_PUBLIC_COMPANY_PHONE || "(16) 3434-1400";
+  const companyName = envs.NEXT_PUBLIC_COMPANY_NAME;
+  const companyEmail = envs.NEXT_PUBLIC_COMPANY_EMAIL;
+  const companyPhone = envs.NEXT_PUBLIC_COMPANY_PHONE;
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">

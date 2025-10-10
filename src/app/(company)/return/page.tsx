@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { envs } from "@/core/config/envs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -20,18 +21,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: `Política de Entrega, Troca e Devolução - ${process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}`,
+  title: `Política de Entrega, Troca e Devolução - ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
   description:
-    "Política completa de entrega, troca e devolução de produtos da Mundial Revenda. Conheça prazos, condições e procedimentos para vendas atacadistas B2B.",
+    `Política completa de entrega, troca e devolução de produtos da ${envs.NEXT_PUBLIC_COMPANY_NAME}. Conheça prazos, condições e procedimentos para vendas atacadistas B2B.`,
 };
 
 export default function ReturnPage() {
   const currentDate = new Date().toLocaleDateString("pt-BR");
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda";
-  const companyEmail =
-    process.env.NEXT_PUBLIC_COMPANY_EMAIL || "contato@mundialrevenda.com.br";
-  const companyPhone =
-    process.env.NEXT_PUBLIC_COMPANY_PHONE || "(16) 3434-1400";
+  const companyName = envs.NEXT_PUBLIC_COMPANY_NAME;
+  const companyEmail = envs.NEXT_PUBLIC_COMPANY_EMAIL;
+  const companyPhone = envs.NEXT_PUBLIC_COMPANY_PHONE;
 
   return (
     <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
@@ -612,8 +611,7 @@ export default function ReturnPage() {
                     </p>
                     <p>
                       <strong>WhatsApp:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_WHATSAPP ||
-                        "(16) 99727-5438"}
+                      {envs.NEXT_PUBLIC_COMPANY_WHATSAPP}
                     </p>
                   </div>
                 </div>

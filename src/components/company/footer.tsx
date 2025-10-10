@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { envs } from "@/core/config/envs";
 
 export default function CompanyFooter() {
   return (
@@ -6,13 +7,13 @@ export default function CompanyFooter() {
       <div className="container grid gap-6 sm:grid-cols-3">
         <div>
           <h4 className="font-semibold">
-            {process.env.NEXT_PUBLIC_COMPANY_NAME}
+            {envs.NEXT_PUBLIC_COMPANY_NAME}
           </h4>
           <p className="text-muted-foreground text-sm">
-            {process.env.NEXT_PUBLIC_COMPANY_EMAIL}
+            {envs.NEXT_PUBLIC_COMPANY_EMAIL}
           </p>
           <p className="text-muted-foreground text-sm">
-            {process.env.NEXT_PUBLIC_COMPANY_PHONE}
+            {envs.NEXT_PUBLIC_COMPANY_PHONE}
           </p>
         </div>
 
@@ -42,7 +43,7 @@ export default function CompanyFooter() {
       </div>
 
       <div className="text-muted-foreground container mt-6 text-center text-sm">
-        © {new Date().getFullYear()} {process.env.NEXT_PUBLIC_COMPANY_NAME}.
+        © {new Date().getFullYear()} {envs.NEXT_PUBLIC_COMPANY_NAME}.
         Todos os direitos reservados.
       </div>
     </footer>

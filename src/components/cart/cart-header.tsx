@@ -7,6 +7,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ModeToggle from "@/components/theme/mode-toggle";
+import { envs } from "@/core/config/envs";
 
 export default function CartHeader() {
   return (
@@ -23,7 +24,7 @@ export default function CartHeader() {
 
             <Link href="/" className="flex-shrink-0">
               <h1 className="text-xl md:text-2xl font-bold text-primary">
-                Caixa Fechada
+                {envs.NEXT_PUBLIC_COMPANY_NAME}
               </h1>
             </Link>
           </div>
