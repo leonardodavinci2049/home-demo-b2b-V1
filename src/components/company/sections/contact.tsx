@@ -29,7 +29,7 @@ export function ContactSection() {
   
   return (
     <section id="contato" className="py-16 sm:py-20">
-      <div className="container px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12 text-center sm:mb-16">
           <h2 className="mb-3 text-2xl font-bold sm:mb-4 sm:text-3xl lg:text-4xl">
             Entre em Contato
