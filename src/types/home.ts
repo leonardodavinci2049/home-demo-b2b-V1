@@ -12,7 +12,11 @@ export interface Product {
   isNew?: boolean;
   discount?: number;
   category: string;
+  subcategory?: string;
   badge?: string;
+  description?: string;
+  inStock?: boolean;
+  brand?: string;
 }
 
 export interface Category {

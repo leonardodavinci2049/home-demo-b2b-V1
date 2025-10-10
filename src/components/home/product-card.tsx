@@ -21,7 +21,7 @@ export default function ProductCard({ product }: ProductCardProps) {
     : 0;
 
   return (
-    <div className="bg-card border border-border rounded-lg overflow-hidden hover:shadow-md transition-all group">
+    <div className="bg-card border border-border rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
       <Link href={`#produto-${product.id}`} className="block">
         {/* Image Container */}
         <div className="relative aspect-square overflow-hidden bg-muted">
