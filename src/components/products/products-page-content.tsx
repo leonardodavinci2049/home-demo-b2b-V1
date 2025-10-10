@@ -26,7 +26,7 @@ export default function ProductsPageContent({ products, categories }: ProductsPa
   return (
     <div className="min-h-screen flex flex-col">
       {/* Reutilizar Header completo da homepage */}
-      <TopBar />
+      {/* <TopBar /> */}
       <MainHeader />
       <NavigationMenu />
 
