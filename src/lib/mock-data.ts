@@ -311,6 +311,208 @@ export const benchProducts: Product[] = [
   },
 ];
 
+// Additional products for the products page
+export const additionalProducts: Product[] = [
+  // Materiais Elétricos
+  {
+    id: "prod-025",
+    name: "Fio Elétrico Flexível 2,5mm 100m",
+    price: 89.9,
+    image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=400",
+    category: "Materiais Elétricos",
+  },
+  {
+    id: "prod-026",
+    name: "Disjuntor Bipolar 25A",
+    price: 34.9,
+    originalPrice: 49.9,
+    image: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=400",
+    discount: 30,
+    category: "Materiais Elétricos",
+  },
+  {
+    id: "prod-027",
+    name: "Tomada 2P+T 10A com Placa",
+    price: 12.9,
+    image: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=400",
+    category: "Materiais Elétricos",
+  },
+  {
+    id: "prod-028",
+    name: "Interruptor Simples com Placa",
+    price: 8.9,
+    image: "https://images.unsplash.com/photo-1585435557343-3b092031a831?w=400",
+    category: "Materiais Elétricos",
+  },
+
+  // Hidráulica
+  {
+    id: "prod-029",
+    name: "Tubo PVC 100mm 6m",
+    price: 45.9,
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400",
+    category: "Hidráulica",
+  },
+  {
+    id: "prod-030",
+    name: "Joelho PVC 90° 100mm",
+    price: 8.5,
+    image: "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=400",
+    category: "Hidráulica",
+  },
+  {
+    id: "prod-031",
+    name: "Registro de Gaveta 3/4",
+    price: 28.9,
+    originalPrice: 39.9,
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400",
+    discount: 28,
+    category: "Hidráulica",
+  },
+  {
+    id: "prod-032",
+    name: "Válvula de Descarga 1.1/2",
+    price: 89.9,
+    image: "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=400",
+    category: "Hidráulica",
+  },
+
+  // Parafusos e Fixadores
+  {
+    id: "prod-033",
+    name: "Parafuso Cabeça Phillips 4x40mm 100un",
+    price: 15.9,
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400",
+    category: "Parafusos e Fixadores",
+  },
+  {
+    id: "prod-034",
+    name: "Bucha Nylon S8 100 Peças",
+    price: 18.9,
+    image: "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=400",
+    category: "Parafusos e Fixadores",
+  },
+  {
+    id: "prod-035",
+    name: "Prego 18x27 1kg",
+    price: 12.5,
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400",
+    category: "Parafusos e Fixadores",
+  },
+  {
+    id: "prod-036",
+    name: "Arruela Lisa M8 50 Peças",
+    price: 9.9,
+    image: "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=400",
+    category: "Parafusos e Fixadores",
+  },
+
+  // Tintas e Vernizes
+  {
+    id: "prod-037",
+    name: "Tinta Acrílica Branca 3,6L",
+    price: 79.9,
+    originalPrice: 99.9,
+    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400",
+    discount: 20,
+    category: "Tintas e Vernizes",
+  },
+  {
+    id: "prod-038",
+    name: "Pincel Chato N°4",
+    price: 8.9,
+    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400",
+    category: "Tintas e Vernizes",
+  },
+  {
+    id: "prod-039",
+    name: "Rolo de Espuma 23cm",
+    price: 14.9,
+    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400",
+    category: "Tintas e Vernizes",
+  },
+  {
+    id: "prod-040",
+    name: "Verniz Marítimo 900ml",
+    price: 45.9,
+    image: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400",
+    category: "Tintas e Vernizes",
+    isNew: true,
+  },
+
+  // Mais Ferramentas Elétricas
+  {
+    id: "prod-041",
+    name: "Parafusadeira de Impacto 18V",
+    price: 459.9,
+    originalPrice: 599.9,
+    image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400",
+    discount: 23,
+    category: "Ferramentas Elétricas",
+    badge: "Oferta",
+  },
+  {
+    id: "prod-042",
+    name: "Micro Retífica 135W",
+    price: 189.9,
+    image: "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400",
+    category: "Ferramentas Elétricas",
+  },
+  {
+    id: "prod-043",
+    name: "Plaina Elétrica 900W",
+    price: 329.9,
+    image: "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400",
+    category: "Ferramentas Elétricas",
+  },
+  {
+    id: "prod-044",
+    name: "Furadeira Magnética 1200W",
+    price: 1899.9,
+    image: "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400",
+    category: "Ferramentas Elétricas",
+    badge: "Profissional",
+  },
+
+  // Mais Ferramentas Manuais
+  {
+    id: "prod-045",
+    name: "Alicate Universal 8",
+    price: 45.9,
+    image: "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=400",
+    category: "Ferramentas Manuais",
+  },
+  {
+    id: "prod-046",
+    name: "Martelo Unha 25mm",
+    price: 29.9,
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400",
+    category: "Ferramentas Manuais",
+  },
+  {
+    id: "prod-047",
+    name: "Lima Bastarda 10",
+    price: 19.9,
+    image: "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e?w=400",
+    category: "Ferramentas Manuais",
+  },
+  {
+    id: "prod-048",
+    name: "Esquadro Profissional 300mm",
+    price: 89.9,
+    image: "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=400",
+    category: "Ferramentas Manuais",
+  },
+];
+
+// All products combined for the products page
+export const allProducts: Product[] = [
+  ...featuredProducts,
+  ...newProducts,
+  ...benchProducts,
+  ...additionalProducts,
+];
+
 // Promotional banners
 export const promoBanners: Banner[] = [
   {
