@@ -48,16 +48,21 @@ export default function MainHeader() {
             variant="ghost"
             size="sm"
             className="hidden lg:flex items-center gap-2"
+            asChild
           >
-            <MessageCircle className="h-5 w-5" />
-            <span className="text-sm">Fale Conosco</span>
+            <Link href="/contact">
+              <MessageCircle className="h-5 w-5" />
+              <span className="text-sm">Fale Conosco</span>
+            </Link>
           </Button>
 
-          <Button variant="ghost" size="sm" className="flex items-center gap-2">
-            <User className="h-5 w-5" />
-            <span className="text-sm hidden md:inline">
-              Entre / Cadastre-se
-            </span>
+          <Button variant="ghost" size="sm" className="flex items-center gap-2" asChild>
+            <Link href="/account">
+              <User className="h-5 w-5" />
+              <span className="text-sm hidden md:inline">
+                Entre / Cadastre-se
+              </span>
+            </Link>
           </Button>
 
           {/* Cart Sidebar */}
