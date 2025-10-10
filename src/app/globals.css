@@ -173,3 +173,10 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Mobile Bottom Navigation - Padding bottom for content */
+@media (max-width: 1023px) {
+  body {
+    padding-bottom: 4rem; /* Space for bottom navigation bar */
+  }
+}
