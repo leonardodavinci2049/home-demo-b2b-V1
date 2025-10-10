@@ -81,31 +81,32 @@ export const navigationItems: NavigationItem[] = [
     hasDropdown: true,
     dropdownItems: categories,
   },
+    {
+    id: "CATALOGO DE PRODUTOS",
+    label: "CATALOGO DE PRODUTOS",
+    href: "/products",
+  },
   {
     id: "monte-seu-pc",
     label: "MONTE SEU PC",
-    href: "#monte-seu-pc",
+    href: "/products",
   },
   {
     id: "pcs-gamers",
     label: "PCs GAMERS",
-    href: "#pcs-gamers",
+    href: "/products",
   },
   {
     id: "promocoes",
     label: "PROMOÇÕES",
-    href: "#promocoes",
+    href: "/products",
   },
   {
     id: "openbox",
     label: "OPENBOX",
-    href: "#openbox",
+    href: "/products",
   },
-  {
-    id: "empresas",
-    label: "EMPRESAS",
-    href: "#empresas",
-  },
+
 ];
 
 // Products mock data

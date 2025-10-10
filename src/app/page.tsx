@@ -26,7 +26,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col">
       {/* 1. Top Bar */}
-      <TopBar />
+      {/* <TopBar /> */}
 
       {/* 2. Main Header */}
       <MainHeader />
