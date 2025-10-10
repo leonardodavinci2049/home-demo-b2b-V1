@@ -1,18 +1,19 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Phone, MapPin, MessageSquare } from "lucide-react";
+import { envs } from "@/core/config/envs";
 
-const CONTACT_DATA = [
+const getContactData = () => [
   {
     icon: Phone,
     title: "Televendas",
-    info: "(16) 99727-5438",
+    info: envs.NEXT_PUBLIC_COMPANY_WHATSAPP.replace(/^55/, '').replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3'),
     color: "green",
   },
   {
     icon: MessageSquare,
     title: "WhatsApp",
-    info: "55 16 99727-5438",
-    href: "https://wa.me/5516997275438",
+    info: envs.NEXT_PUBLIC_COMPANY_WHATSAPP.replace(/(\d{2})(\d{2})(\d{5})(\d{4})/, '$1 $2 $3-$4'),
+    href: `https://wa.me/${envs.NEXT_PUBLIC_COMPANY_WHATSAPP}`,
     color: "green",
   },
   {
@@ -24,6 +25,8 @@ const CONTACT_DATA = [
 ] as const;
 
 export function ContactSection() {
+  const CONTACT_DATA = getContactData();
+  
   return (
     <section id="contato" className="py-16 sm:py-20">
       <div className="container px-4 sm:px-6 lg:px-8">

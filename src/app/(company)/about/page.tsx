@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { envs } from "@/core/config/envs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -18,13 +19,12 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: `Quem Somos - ${process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}`,
+  title: `Quem Somos - ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
   description:
-    "Conheça a história da Mundial Revenda, empresa atacadista B2B com mais de 30 anos de experiência no mercado. Excelência em atendimento e os melhores preços para sua empresa.",
+    `Conheça a história da ${envs.NEXT_PUBLIC_COMPANY_NAME}, empresa atacadista B2B com mais de 30 anos de experiência no mercado. Excelência em atendimento e os melhores preços para sua empresa.`,
 };
 
 export default function AboutPage() {
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda";
   const currentYear = new Date().getFullYear();
   const foundingYear = 1994;
   const yearsInMarket = currentYear - foundingYear;
@@ -152,7 +152,7 @@ export default function AboutPage() {
       <section className="mb-16">
         <h2 className="mb-12 flex items-center justify-center gap-3 text-center text-3xl font-bold">
           <Clock className="text-primary h-8 w-8" />
-          Linha do Tempo - Mundial Revenda
+          Linha do Tempo - {envs.NEXT_PUBLIC_COMPANY_NAME}
         </h2>
 
         <div className="relative">
@@ -163,7 +163,7 @@ export default function AboutPage() {
             {[
               {
                 year: "1994",
-                title: "Nasce a Mundial Distribuidora",
+                title: `Nasce a ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
                 description:
                   "Início das atividades comercializando produtos de informática e eletrônicos, atuando no setor atacadista em Ribeirão Preto e região.",
                 icon: <Building2 className="h-6 w-6" />,
@@ -211,7 +211,7 @@ export default function AboutPage() {
               },
               {
                 year: "2024",
-                title: "Mundial Revenda B2B",
+                title: `${envs.NEXT_PUBLIC_COMPANY_NAME} B2B`,
                 description:
                   "Lançamento da plataforma especializada em vendas atacadistas para empresas, com foco total no segmento B2B.",
                 icon: <Star className="h-6 w-6" />,
@@ -444,12 +444,12 @@ export default function AboutPage() {
             </CardTitle>
           </CardHeader>
           <CardContent className="prose prose-lg max-w-none">
-            <p className="text-muted-foreground mb-4 leading-relaxed">
+            <p className="text-muted-foreground leading-relaxed">
               A tecnologia evolui rapidamente, e é inevitável que ela continue
               influenciando nossa forma de trabalhar, de nos relacionarmos e de
               gerirmos nossas vidas. Estar em sintonia com essa evolução e
               disponibilizar o melhor em produtos e serviços é o compromisso da{" "}
-              <strong>{companyName}</strong>.
+              <strong>{envs.NEXT_PUBLIC_COMPANY_NAME}</strong>.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Nos últimos anos, realizamos grandes investimentos em gestão de
@@ -475,21 +475,19 @@ export default function AboutPage() {
               <div>
                 <h3 className="mb-2 font-semibold">Telefone</h3>
                 <p className="opacity-90">
-                  {process.env.NEXT_PUBLIC_COMPANY_PHONE || "(16) 3434-1400"}
+                  {envs.NEXT_PUBLIC_COMPANY_PHONE}
                 </p>
               </div>
               <div>
                 <h3 className="mb-2 font-semibold">WhatsApp</h3>
                 <p className="opacity-90">
-                  {process.env.NEXT_PUBLIC_COMPANY_WHATSAPP ||
-                    "(16) 99727-5438"}
+                  {envs.NEXT_PUBLIC_COMPANY_WHATSAPP}
                 </p>
               </div>
               <div>
                 <h3 className="mb-2 font-semibold">E-mail</h3>
                 <p className="opacity-90">
-                  {process.env.NEXT_PUBLIC_COMPANY_EMAIL ||
-                    "contato@mundialrevenda.com.br"}
+                  {envs.NEXT_PUBLIC_COMPANY_EMAIL}
                 </p>
               </div>
             </div>

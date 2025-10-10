@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { envs } from "@/core/config/envs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -17,16 +18,15 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: `Política Anti-Spam - ${process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}`,
+  title: `Política Anti-Spam - ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
   description:
-    "Política Anti-Spam da Mundial Revenda. Conheça nosso compromisso contra práticas abusivas de e-mail e como garantimos comunicações éticas e responsáveis.",
+    `Política Anti-Spam da ${envs.NEXT_PUBLIC_COMPANY_NAME}. Conheça nosso compromisso contra práticas abusivas de e-mail e como garantimos comunicações éticas e responsáveis.`,
 };
 
 export default function AntispamPage() {
   const currentDate = new Date().toLocaleDateString("pt-BR");
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda";
-  const companyEmail =
-    process.env.NEXT_PUBLIC_COMPANY_EMAIL || "contato@mundialrevenda.com.br";
+  const companyName = envs.NEXT_PUBLIC_COMPANY_NAME;
+  const companyEmail = envs.NEXT_PUBLIC_COMPANY_EMAIL;
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
@@ -426,12 +426,11 @@ export default function AntispamPage() {
                   </p>
                   <p>
                     <strong>Telefone:</strong>{" "}
-                    {process.env.NEXT_PUBLIC_COMPANY_PHONE || "(16) 3434-1400"}
+                    {envs.NEXT_PUBLIC_COMPANY_PHONE}
                   </p>
                   <p>
                     <strong>WhatsApp:</strong>{" "}
-                    {process.env.NEXT_PUBLIC_COMPANY_WHATSAPP ||
-                      "(16) 99727-5438"}
+                    {envs.NEXT_PUBLIC_COMPANY_WHATSAPP}
                   </p>
                   <p>
                     <strong>Formulário:</strong> Canal &ldquo;Fale
@@ -576,13 +575,11 @@ export default function AntispamPage() {
                     </p>
                     <p>
                       <strong>Telefone:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_PHONE ||
-                        "(16) 3434-1400"}
+                      {envs.NEXT_PUBLIC_COMPANY_PHONE}
                     </p>
                     <p>
                       <strong>WhatsApp:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_WHATSAPP ||
-                        "(16) 99727-5438"}
+                      {envs.NEXT_PUBLIC_COMPANY_WHATSAPP}
                     </p>
                     <p>
                       <strong>Formulário:</strong> Canal &ldquo;Fale

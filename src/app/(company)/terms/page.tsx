@@ -1,12 +1,13 @@
 import { Metadata } from "next";
+import { envs } from "@/core/config/envs";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { AlertCircle, Building2, FileText, Shield, Scale } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: `Termos e Condições - ${process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}`,
+  title: `Termos e Condições - ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
   description:
-    "Termos de uso e condições para vendas no atacado B2B. Conheça as regras e políticas que regem nossa plataforma de e-commerce atacadista.",
+    `Termos de uso e condições para vendas no atacado B2B da ${envs.NEXT_PUBLIC_COMPANY_NAME}. Conheça as regras e políticas que regem nossa plataforma de e-commerce atacadista.`,
 };
 
 export default function TermsPage() {
@@ -157,7 +158,7 @@ export default function TermsPage() {
               <p className="text-muted-foreground leading-relaxed">
                 Os TERMOS DE USO são estabelecidos entre a{" "}
                 <strong>
-                  {process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}
+                  {envs.NEXT_PUBLIC_COMPANY_NAME}
                 </strong>{" "}
                 e você, o USUÁRIO. Reservamo-nos o direito de, a nosso critério,
                 alterar, modificar, atualizar, adicionar ou remover seções
@@ -375,7 +376,7 @@ export default function TermsPage() {
             <CardContent className="prose prose-slate max-w-none">
               <p className="text-muted-foreground leading-relaxed">
                 Todos os materiais contidos neste website constituem propriedade
-                da {process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}
+                da {envs.NEXT_PUBLIC_COMPANY_NAME}
                 ou dos fabricantes referidos através de suas marcas e produtos.
               </p>
               <p className="text-muted-foreground leading-relaxed">
@@ -435,23 +436,19 @@ export default function TermsPage() {
                   <div className="space-y-2 text-sm">
                     <p>
                       <strong>Razão Social:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_NAME ||
-                        "Mundial Revenda"}
+                      {envs.NEXT_PUBLIC_COMPANY_NAME}
                     </p>
                     <p>
                       <strong>Telefone:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_PHONE ||
-                        "(16) 3434-1400"}
+                      {envs.NEXT_PUBLIC_COMPANY_PHONE}
                     </p>
                     <p>
                       <strong>WhatsApp:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_WHATSAPP ||
-                        "(16) 99727-5438"}
+                      {envs.NEXT_PUBLIC_COMPANY_WHATSAPP}
                     </p>
                     <p>
                       <strong>E-mail:</strong>{" "}
-                      {process.env.NEXT_PUBLIC_COMPANY_EMAIL ||
-                        "contato@mundialrevenda.com.br"}
+                      {envs.NEXT_PUBLIC_COMPANY_EMAIL}
                     </p>
                   </div>
                 </div>
@@ -475,7 +472,7 @@ export default function TermsPage() {
                 <p className="text-muted-foreground mb-2 text-sm">
                   <strong>
                     Copyright © 2011-{new Date().getFullYear()} |{" "}
-                    {process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"}
+                    {envs.NEXT_PUBLIC_COMPANY_NAME}
                   </strong>
                 </p>
                 <p className="text-muted-foreground text-xs">

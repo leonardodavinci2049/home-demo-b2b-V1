@@ -2,11 +2,12 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { MapPin, Phone, Clock, Star } from "lucide-react";
 import type { ContactInfo } from "@/types/home-type";
+import { envs } from "@/core/config/envs";
 
-const CONTACT_INFO: ContactInfo = {
+const CONTACT_INFO = {
   address: "Av. Caramuru, 1008 - Jardim Sumaré\nRibeirão Preto - SP, 14025-080",
-  phone: "(16) 3434-1400",
-  email: "contato@mundialrevenda.com.br",
+  phone: envs.NEXT_PUBLIC_COMPANY_PHONE,
+  email: envs.NEXT_PUBLIC_COMPANY_EMAIL,
   hours: {
     weekdays: "Segunda a Sexta: 8h às 18h",
     saturday: "Sábado: 8h às 12h",
@@ -42,7 +43,7 @@ export function LocationSection() {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 className="h-[300px] w-full sm:h-[350px] lg:h-[400px]"
-                title={`Localização da ${process.env.NEXT_PUBLIC_COMPANY_NAME}`}
+                title={`Localização da ${envs.NEXT_PUBLIC_COMPANY_NAME}`}
               />
             </div>
           </div>
@@ -51,7 +52,7 @@ export function LocationSection() {
           <div className="order-1 space-y-6 sm:space-y-8 lg:order-2">
             <div>
               <h3 className="mb-4 text-xl font-bold sm:mb-6 sm:text-2xl">
-                {process.env.NEXT_PUBLIC_COMPANY_NAME}
+                {envs.NEXT_PUBLIC_COMPANY_NAME}
               </h3>
 
               <div className="space-y-4 sm:space-y-6">

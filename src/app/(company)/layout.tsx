@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import CompanyHeader from "@/components/company/header";
-import CompanyFooter from "@/components/company/footer";
+import { envs } from "@/core/config/envs";
+import Header from "@/components/company/header";
+import Footer from "@/components/company/footer";
 
 export const metadata: Metadata = {
-  title:
-    "Empresa - " + (process.env.NEXT_PUBLIC_COMPANY_NAME || "Mundial Revenda"),
+  title: `Empresa - ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
 };
 
 export default async function CompanyLayout({
@@ -17,11 +17,11 @@ export default async function CompanyLayout({
     <div>
       {/* Header - possível que precise de dados de sessão para controlar exibição de preços */}
       {/* Usamos componente client dentro do Server Component */}
-      <CompanyHeader />
+      <Header />
 
       <main className="min-h-[60vh] py-12">{children}</main>
 
-      <CompanyFooter />
+      <Footer />
     </div>
   );
 }

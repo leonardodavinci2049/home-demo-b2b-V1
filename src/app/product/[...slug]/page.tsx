@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { allProducts } from "@/lib/mock-data";
+import { envs } from "@/core/config/envs";
 import { ProductImageGallery } from "@/components/product/product-image-gallery";
 import { ProductInfo } from "@/components/product/product-info";
 import { ProductActions } from "@/components/product/product-actions";
@@ -129,7 +130,7 @@ export async function generateMetadata({ params }: ProductDetailsPageProps) {
   }
 
   return {
-    title: `${product.name} | Caixa Fechada`,
+    title: `${product.name} | ${envs.NEXT_PUBLIC_COMPANY_NAME}`,
     description: `Compre ${product.name} por R$ ${product.price.toFixed(2)}. ${product.category}. Frete grátis para pedidos acima de R$ 199.`,
   };
 }

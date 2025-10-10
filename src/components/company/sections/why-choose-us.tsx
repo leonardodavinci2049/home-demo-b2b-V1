@@ -1,4 +1,5 @@
 import { Shield, Zap, Globe } from "lucide-react";
+import { envs } from "@/core/config/envs";
 
 const FEATURES_DATA = [
   {
@@ -30,7 +31,7 @@ export function WhyChooseUsSection() {
       <div className="container px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 sm:mb-16">
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">
-            Por que escolher a {process.env.NEXT_PUBLIC_COMPANY_NAME}?
+            Por que escolher a {envs.NEXT_PUBLIC_COMPANY_NAME}?
           </h2>
           <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto px-4 sm:px-0">
             Oferecemos as melhores condições para o seu negócio prosperar
