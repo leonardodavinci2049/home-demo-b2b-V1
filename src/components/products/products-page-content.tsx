@@ -42,7 +42,7 @@ export default function ProductsPageContent({ products, categories }: ProductsPa
         </nav>
 
         {/* Page Title */}
-        <div className="text-center mb-8 bg-card border border-border rounded-lg shadow-sm p-6">
+      {/*   <div className="text-center mb-8 bg-card border border-border rounded-lg shadow-sm p-6">
           <h1 className="text-3xl font-bold text-foreground mb-2">
             Nossos Produtos
           </h1>
@@ -50,7 +50,7 @@ export default function ProductsPageContent({ products, categories }: ProductsPa
             Encontramos {products.length} produtos
           </p>
         </div>
-
+ */}
         {/* Filters - Horizontal bar */}
         <ProductFilters 
           categories={categories} 
