@@ -15,6 +15,41 @@
  * - `cart-item-card.tsx` - Individual cart item with quantity controls
  * - `cart-coupon.tsx` - Coupon code input and application
  * - `continue-shopping-button.tsx` - Navigation button
+ * - `cart-sidebar.tsx` - Right sidebar with cart summary (opens from mini cart)
+ * 
+ * ## Cart Sidebar Component
+ * 
+ * The `cart-sidebar.tsx` is a Sheet component that displays a quick cart summary.
+ * 
+ * ### Features:
+ * - Opens when clicking mini cart icon in headers
+ * - Displays all cart items with image, name, SKU
+ * - Quantity controls (+/-) with stock validation
+ * - Remove item functionality
+ * - Shows subtotal, shipping, and total
+ * - Installment options
+ * - Two action buttons: "Ver Carrinho" and "Finalizar Compra"
+ * - Free shipping indicator (R$ 299 threshold)
+ * - Empty state with illustration
+ * - Responsive: 75% width on mobile, fixed width on desktop
+ * 
+ * ### Usage:
+ * ```tsx
+ * import CartSidebar from "@/components/cart/cart-sidebar";
+ * 
+ * // Default trigger (shopping cart icon with badge)
+ * <CartSidebar itemCount={2} />
+ * 
+ * // Custom trigger
+ * <CartSidebar
+ *   itemCount={3}
+ *   trigger={<button>Custom Button</button>}
+ * />
+ * ```
+ * 
+ * ### Implementation Locations:
+ * - `main-header.tsx` - Desktop header
+ * - `mobile-bottom-nav.tsx` - Mobile bottom navigation
  * 
  * ## Features
  * 

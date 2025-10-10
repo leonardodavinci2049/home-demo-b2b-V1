@@ -129,7 +129,7 @@ export async function generateMetadata({ params }: ProductDetailsPageProps) {
   }
 
   return {
-    title: `${product.name} | Mundial Revenda`,
+    title: `${product.name} | Caixa Fechada`,
     description: `Compre ${product.name} por R$ ${product.price.toFixed(2)}. ${product.category}. Frete grátis para pedidos acima de R$ 199.`,
   };
 }
