@@ -17,6 +17,7 @@ import AboutSection from "@/components/home/about-section";
 import LocationSection from "@/components/home/location-section";
 import Newsletter from "@/components/home/newsletter";
 import Footer from "@/components/home/footer";
+import MobileBottomNav from "@/components/home/mobile-bottom-nav";
 
 // Import mock data
 import { featuredProducts, newProducts, benchProducts } from "@/lib/mock-data";
@@ -89,6 +90,9 @@ export default function HomePage() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Mobile Bottom Navigation - Only visible on mobile */}
+      <MobileBottomNav />
     </div>
   );
 }
