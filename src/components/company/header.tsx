@@ -10,11 +10,7 @@ import Link from "next/link";
 
 
 
-interface HeaderProps {
-  isLoggedIn?: boolean;
-}
-
-export default function CompanyHeader({ isLoggedIn = false }: HeaderProps) {
+export default function CompanyHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);

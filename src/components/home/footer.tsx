@@ -4,6 +4,7 @@
  */
 
 import Link from "next/link";
+import Image from "next/image";
 import {
   Facebook,
   Instagram,
@@ -11,6 +12,7 @@ import {
   Youtube,
   CreditCard,
 } from "lucide-react";
+import { envs } from "@/core/config/envs";
 
 export default function Footer() {
   return (
@@ -20,7 +22,18 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Column 1: Institutional */}
           <div className="space-y-4">
-            <h3 className="text-primary font-bold text-lg">CAIXAFECHADA</h3>
+            <div className="flex items-center gap-2">
+              <Image
+                src="/images/logo/logo-header.png"
+                alt={`${envs.NEXT_PUBLIC_COMPANY_NAME} Logo`}
+                width={64}
+                height={32}
+                className="h-8 w-16"
+              />
+              <h3 className="text-primary font-bold text-lg">
+                {envs.NEXT_PUBLIC_COMPANY_NAME}
+              </h3>
+            </div>
             <p className="text-muted-foreground text-sm">
               Sua parceira em ferramentas e equipamentos
             </p>

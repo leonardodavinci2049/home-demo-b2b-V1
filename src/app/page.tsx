@@ -3,7 +3,6 @@
  * Complete homepage with all sections in the correct order
  */
 
-import TopBar from "@/components/home/top-bar";
 import MainHeader from "@/components/home/main-header";
 import NavigationMenu from "@/components/home/navigation-menu";
 import HeroBanner from "@/components/home/hero-banner";

@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { MapPin, Phone, Clock, Star } from "lucide-react";
-import type { ContactInfo } from "@/types/home-type";
 import { envs } from "@/core/config/envs";
 
 const CONTACT_INFO = {
@@ -18,7 +17,7 @@ const CONTACT_INFO = {
 export function LocationSection() {
   return (
     <section className="bg-muted/50 py-16 sm:py-20">
-      <div className="container px-4 sm:px-6 lg:px-8">
+      <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 text-center sm:mb-12">
           <h2 className="mb-3 text-2xl font-bold sm:mb-4 sm:text-3xl lg:text-4xl">
             Visite Nossa Loja Física
