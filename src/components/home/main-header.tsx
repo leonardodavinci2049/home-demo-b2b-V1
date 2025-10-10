@@ -10,6 +10,7 @@ import { Search, MessageCircle, User, ShoppingCart } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import ModeToggle from "@/components/theme/mode-toggle";
 
 export default function MainHeader() {
   return (
@@ -57,6 +58,9 @@ export default function MainHeader() {
               3
             </Badge>
           </Button>
+
+          {/* Theme Toggle */}
+          <ModeToggle />
         </div>
       </div>
     </header>

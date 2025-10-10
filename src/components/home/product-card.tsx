@@ -20,9 +20,16 @@ export default function ProductCard({ product }: ProductCardProps) {
       )
     : 0;
 
+  // Generate product URL
+  const productUrl = `/product/${product.category
+    .toLowerCase()
+    .replace(/\s+/g, "-")}/${product.id}/${product.name
+    .toLowerCase()
+    .replace(/\s+/g, "-")}`;
+
   return (
     <div className="bg-card border border-border rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
-      <Link href={`#produto-${product.id}`} className="block">
+      <Link href={productUrl} className="block">
         {/* Image Container */}
         <div className="relative aspect-square overflow-hidden bg-muted">
           <Image

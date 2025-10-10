@@ -17,6 +17,8 @@ export interface Product {
   description?: string;
   inStock?: boolean;
   brand?: string;
+  rating?: number;
+  reviewCount?: number;
 }
 
 export interface Category {
