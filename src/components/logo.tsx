@@ -7,9 +7,9 @@ export default function Logo() {
       <Image
         src="/images/logo/logo-header.png"
         alt={`${envs.NEXT_PUBLIC_COMPANY_NAME} Logo`}
-        width={32}
+        width={64}
         height={32}
-        className="h-7 w-7 sm:h-8 sm:w-8"
+        className="h-8 w-16 sm:h-10 sm:w-20"
       />
       <span className="text-lg font-bold sm:text-xl">
         {envs.NEXT_PUBLIC_COMPANY_NAME}

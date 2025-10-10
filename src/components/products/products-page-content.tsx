@@ -6,7 +6,6 @@
 "use client";
 
 import { useState } from "react";
-import TopBar from "@/components/home/top-bar";
 import MainHeader from "@/components/home/main-header";
 import NavigationMenu from "@/components/home/navigation-menu";
 import Footer from "@/components/home/footer";

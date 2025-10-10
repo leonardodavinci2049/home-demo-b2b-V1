@@ -6,9 +6,11 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { ShoppingCart, Menu, ChevronDown } from "lucide-react";
 import ModeToggle from "@/components/theme/mode-toggle";
 import AccountMobileMenu from "./account-mobile-menu";
+import { envs } from "@/core/config/envs";
 import { useState } from "react";
 
 export default function AccountHeader() {
@@ -40,8 +42,15 @@ export default function AccountHeader() {
         <div className="flex items-center justify-between gap-4">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="text-2xl font-bold text-primary">
-              CAXA FECHADA
+            <Image
+              src="/images/logo/logo-header.png"
+              alt={`${envs.NEXT_PUBLIC_COMPANY_NAME} Logo`}
+              width={64}
+              height={32}
+              className="h-8 w-16"
+            />
+            <div className="text-xl md:text-2xl font-bold text-primary">
+              {envs.NEXT_PUBLIC_COMPANY_NAME}
             </div>
           </Link>
 
