@@ -6,19 +6,30 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Search, MessageCircle, User } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import ModeToggle from "@/components/theme/mode-toggle";
 import CartSidebar from "@/components/cart/cart-sidebar";
+import { envs } from "@/core/config/envs";
 
 export default function MainHeader() {
   return (
     <header className="bg-card border-b border-border py-4 px-4">
       <div className="container mx-auto max-w-7xl flex items-center gap-4">
         {/* Logo */}
-        <Link href="/" className="flex-shrink-0">
-          <h1 className="text-2xl font-bold text-primary">CAIXAFECHADA</h1>
+        <Link href="/" className="flex-shrink-0 flex items-center gap-2">
+          <Image
+            src="/images/logo/logo-header.png"
+            alt={`${envs.NEXT_PUBLIC_COMPANY_NAME} Logo`}
+            width={64}
+            height={32}
+            className="h-8 w-16 sm:h-10 sm:w-20"
+          />
+          <h1 className="text-xl font-bold text-primary sm:text-2xl">
+            {envs.NEXT_PUBLIC_COMPANY_NAME}
+          </h1>
         </Link>
 
         {/* Search Bar */}

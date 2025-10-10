@@ -4,6 +4,7 @@
  */
 
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ModeToggle from "@/components/theme/mode-toggle";
@@ -22,7 +23,14 @@ export default function CartHeader() {
               </Link>
             </Button>
 
-            <Link href="/" className="flex-shrink-0">
+            <Link href="/" className="flex-shrink-0 flex items-center gap-2">
+              <Image
+                src="/images/logo/logo-header.png"
+                alt={`${envs.NEXT_PUBLIC_COMPANY_NAME} Logo`}
+                width={64}
+                height={32}
+                className="h-8 w-16"
+              />
               <h1 className="text-xl md:text-2xl font-bold text-primary">
                 {envs.NEXT_PUBLIC_COMPANY_NAME}
               </h1>
